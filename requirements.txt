@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+passlib
+bcrypt<5  # compatibility with passlib 1.7.x
+PyJWT
+slowapi
+pydantic-settings
+python-dotenv
